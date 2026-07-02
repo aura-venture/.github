@@ -1,0 +1,21 @@
+name: Research
+description: Operator-in-browser research — must produce a provenance artifact (clickable URLs + timestamps)
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources to check
+      description: URLs or descriptions of where to look
+  - type: textarea
+    id: output
+    attributes:
+      label: Output artifact location
+      placeholder: "e.g. knowledge/research/aura-drop/<slug>/findings.md"
+  - type: textarea
+    id: done-when
+    attributes:
+      label: Done when
