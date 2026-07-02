@@ -1,0 +1,29 @@
+name: Epic
+description: Large initiative with sub-issues and a defined DoD
+body:
+  - type: input
+    id: id
+    attributes:
+      label: ID (e.g. BF-CLB-01)
+      placeholder: "TRACK-SUB-NN"
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal (one paragraph)
+  - type: textarea
+    id: phases
+    attributes:
+      label: Phases / sub-issues
+      description: List each phase — create as sub-issues after this Epic is open
+  - type: textarea
+    id: dod
+    attributes:
+      label: Done when (DoD)
+  - type: input
+    id: plan
+    attributes:
+      label: Plan document (path in nordis or core repo)
+  - type: input
+    id: gate
+    attributes:
+      label: Gate / blocked by (if any)

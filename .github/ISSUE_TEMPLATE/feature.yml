@@ -1,0 +1,19 @@
+name: Feature
+description: Product or storefront capability — Putte's lane
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What to build
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+  - type: input
+    id: parent
+    attributes:
+      label: Parent Epic (issue #)
+  - type: input
+    id: linked
+    attributes:
+      label: Linked issues or dependencies (if any)

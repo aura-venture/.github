@@ -1,0 +1,26 @@
+name: Task
+description: Discrete operational work item — setup, admin, config, legal (one session or less)
+body:
+  - type: input
+    id: track
+    attributes:
+      label: Track
+      description: "Business-function taxonomy — mirrors the board 'Track' org field, which is authoritative (this input is just a hint at creation)."
+      placeholder: "Strategy & Governance / Legal / Finance / Commerce / Supply Chain / Marketing / Content / Technology / Data / Market Intelligence / Operations"
+  - type: textarea
+    id: description
+    attributes:
+      label: What needs to be done
+  - type: textarea
+    id: done-when
+    attributes:
+      label: Done when
+  - type: input
+    id: gate
+    attributes:
+      label: Gate / blocker (if any)
+  - type: input
+    id: effort
+    attributes:
+      label: Effort
+      placeholder: "S (<2h) / M (half-day) / L (full day) / XL (multi-day)"

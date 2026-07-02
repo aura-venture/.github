@@ -1,0 +1,20 @@
+name: Bug
+description: Code defect in a running system
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is broken
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+  - type: input
+    id: suite
+    attributes:
+      label: Test command to verify fix
+      placeholder: "e.g. python -m pytest agent/test_run_analysis.py"
