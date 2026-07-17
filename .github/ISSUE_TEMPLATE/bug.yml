@@ -1,6 +1,18 @@
 name: Bug
 description: Code defect in a running system
+type: Bug
 body:
+  - type: input
+    id: summary
+    attributes:
+      label: Summary (~140 chars)
+      description: "What to DO — copied into the board's Summary org field. Never the done-when."
+  - type: input
+    id: segment
+    attributes:
+      label: Segment
+      placeholder: "biophilic / platform"
+      description: "The operating unit this work serves — also set the Segment org field."
   - type: textarea
     id: what
     attributes:

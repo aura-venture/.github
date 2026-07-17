@@ -1,0 +1,10 @@
+# Org-default issue chooser config (was genuinely absent — added at the 2026-07-17
+# operating-model execution, core#60).
+# blank_issues_enabled: false forces the web chooser through the five forms, so convention
+# is encoded at creation. gh CLI / API issue creation is unaffected (AI-created issues
+# carry the convention in their bodies per operations/SOP-project-management.md §5.1).
+blank_issues_enabled: false
+contact_links:
+  - name: Board manual — how projects work
+    url: https://github.com/aura-venture/core/blob/main/operations/SOP-project-management.md
+    about: What is (and is not) an issue, the fields, the hierarchy, the weekly review.

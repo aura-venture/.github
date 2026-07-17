@@ -1,6 +1,23 @@
 name: Research
 description: Operator-in-browser research — must produce a provenance artifact (clickable URLs + timestamps)
+type: Research
 body:
+  - type: input
+    id: summary
+    attributes:
+      label: Summary (~140 chars)
+      description: "What to DO — copied into the board's Summary org field. Never the done-when."
+  - type: input
+    id: segment
+    attributes:
+      label: Segment
+      placeholder: "biophilic / platform"
+      description: "The operating unit this work serves — also set the Segment org field."
+  - type: input
+    id: parent
+    attributes:
+      label: Parent Epic (issue #) — or "top-level: yes"
+      placeholder: "#N, or top-level: yes if no epic fits"
   - type: textarea
     id: question
     attributes:
@@ -14,7 +31,7 @@ body:
     id: output
     attributes:
       label: Output artifact location
-      placeholder: "e.g. knowledge/research/aura-drop/<slug>/findings.md"
+      placeholder: "path in the core repo, e.g. architecture/business/legal/research/<slug>/findings.md"
   - type: textarea
     id: done-when
     attributes:

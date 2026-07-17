@@ -1,11 +1,18 @@
 name: Epic
-description: Large initiative with sub-issues and a defined DoD
+description: Bounded initiative with sub-issues and a done-when — closes when met (never a durable container)
+type: Epic
 body:
   - type: input
-    id: id
+    id: summary
     attributes:
-      label: ID (e.g. BF-CLB-01)
-      placeholder: "TRACK-SUB-NN"
+      label: Summary (~140 chars)
+      description: "What to DO — copied into the board's Summary org field. Never the done-when (the body owns it), never what it unblocks (the gate graph owns it)."
+  - type: input
+    id: segment
+    attributes:
+      label: Segment
+      placeholder: "biophilic / platform"
+      description: "The operating unit this work serves — also set the Segment org field."
   - type: textarea
     id: goal
     attributes:
@@ -13,17 +20,20 @@ body:
   - type: textarea
     id: phases
     attributes:
-      label: Phases / sub-issues
-      description: List each phase — create as sub-issues after this Epic is open
+      label: Children
+      description: List the child issues — create as sub-issues after this Epic is open. Dependency between siblings is a gate ("Blocked by #N"), not deeper nesting.
   - type: textarea
     id: dod
     attributes:
       label: Done when (DoD)
+      description: "Required — an Epic without a done-when is a durable container in disguise."
   - type: input
     id: plan
     attributes:
-      label: Plan document (path in nordis or core repo)
+      label: Plan document (path in the core repo)
+      placeholder: "e.g. development/operating-model/DESIGN-operating-model.md"
   - type: input
     id: gate
     attributes:
-      label: Gate / blocked by (if any)
+      label: Blocked by (if any)
+      placeholder: "#N — issue links or a satisfied decision-record path; never legacy codes"
