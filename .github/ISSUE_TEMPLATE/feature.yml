@@ -1,6 +1,24 @@
 name: Feature
-description: Product or storefront capability — Putte's lane
+description: Durable product, storefront, or engine/platform capability increment
+type: Feature
 body:
+  - type: input
+    id: summary
+    attributes:
+      label: Summary (~140 chars)
+      description: "What to DO — copied into the board's Summary org field. Never the done-when."
+  - type: input
+    id: segment
+    attributes:
+      label: Segment
+      placeholder: "biophilic / platform"
+      description: "The operating unit this work serves — also set the Segment org field."
+  - type: input
+    id: product
+    attributes:
+      label: Product
+      placeholder: "analysis-engine / architecture-engine / venture-os / storefront"
+      description: "A Feature is an increment on something with a Product value — also set the Product org field."
   - type: textarea
     id: what
     attributes:
@@ -12,8 +30,10 @@ body:
   - type: input
     id: parent
     attributes:
-      label: Parent Epic (issue #)
+      label: Parent Epic (issue #) — or "top-level: yes"
+      placeholder: "#N, or top-level: yes if no epic fits"
   - type: input
-    id: linked
+    id: gate
     attributes:
-      label: Linked issues or dependencies (if any)
+      label: Blocked by (if any)
+      placeholder: "#N — issue links or a satisfied decision-record path; never legacy codes"

@@ -1,6 +1,23 @@
 name: Task
 description: Discrete operational work item — setup, admin, config, legal (one session or less)
+type: Task
 body:
+  - type: input
+    id: summary
+    attributes:
+      label: Summary (~140 chars)
+      description: "What to DO — copied into the board's Summary org field. Never the done-when."
+  - type: input
+    id: segment
+    attributes:
+      label: Segment
+      placeholder: "biophilic / platform"
+      description: "The operating unit this work serves — also set the Segment org field."
+  - type: input
+    id: parent
+    attributes:
+      label: Parent Epic (issue #) — or "top-level: yes"
+      placeholder: "#N, or top-level: yes if no epic fits"
   - type: input
     id: track
     attributes:
@@ -18,7 +35,8 @@ body:
   - type: input
     id: gate
     attributes:
-      label: Gate / blocker (if any)
+      label: Blocked by (if any)
+      placeholder: "#N — issue links or a satisfied decision-record path; never legacy codes"
   - type: input
     id: effort
     attributes:
